@@ -1,0 +1,53 @@
+{
+  "name": "whatsapp-export-parser",
+  "version": "0.2.0",
+  "description": "Dependency-free TypeScript parser for real-world WhatsApp chat exports — iPhone and Android, every locale (Arabic/RTL, Eastern digits, localised AM/PM), browser and edge safe.",
+  "license": "MIT",
+  "type": "module",
+  "author": "Neverfar (https://neverfar.app)",
+  "keywords": [
+    "whatsapp",
+    "whatsapp-parser",
+    "whatsapp-export",
+    "chat-export",
+    "chat",
+    "parser",
+    "_chat.txt",
+    "analyzer",
+    "chat-analytics",
+    "arabic",
+    "rtl",
+    "i18n",
+    "browser",
+    "zero-dependencies",
+    "typescript"
+  ],
+  "homepage": "https://neverfar.app/whatsapp-export-format",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NeverFar-app/whatsapp-export-parser.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NeverFar-app/whatsapp-export-parser/issues"
+  },
+  "sideEffects": false,
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./analyze": "./src/analyze.ts"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0"
+  }
+}
